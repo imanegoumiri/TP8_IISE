@@ -1,0 +1,24 @@
+name: flutter_hello_world
+description: A new Flutter project
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'   # ou sdk: '^3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.0.0
+  web3dart: ^2.5.0
+  http: ^0.13.0
+  web_socket_channel: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - src/artifacts/HelloWorld.json
